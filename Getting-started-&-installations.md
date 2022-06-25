@@ -6,7 +6,7 @@ We will use this for as a version control system.
 1. (Optional) A dedicated text editor -- popular ones include [Visual Studio Code](https://code.visualstudio.com/) (VS Code) and [Sublime](https://www.sublimetext.com/). In this tutorial I'll use VS Code
 
 
-## Install software
+## Step 1 Install go and Hugo 
 
 1. Open Windows Powershell as administrator (you can do this with right-click and select option 'Run as Administrator' We will install two programs via Choco.
  
@@ -31,12 +31,15 @@ Test the installations with
 
 If these commands return some version number, then you've successfully installed the software. 
 
-[[https://github.com/stiatragul/maba.org.au/blob/master/tutorial_wiki/installation/Step1.gif|alt=installation]]
+[[https://github.com/stiatragul/maba.org.au/blob/master/tutorial_wiki/installation/Step1.gif]]
 
-## Download Git repository via Github Desktop
+## Step 2 Download Git repository via Github Desktop
 
 [[https://github.com/stiatragul/maba.org.au/blob/master/tutorial_wiki/Step2.gif]]
 
-## Download Google Cloud Storage utility tools
+## Step 3 Download Google Cloud Storage utility tools
 
+We use this to synchronise our local folder with Google Cloud storage
 You can view installation instructions [here](https://cloud.google.com/storage/docs/gsutil_install)
+
+
